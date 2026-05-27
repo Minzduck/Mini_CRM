@@ -1,0 +1,24 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^cd '/Users/duckyshelby/Mini crm' && git status --short && echo '---' && git remote -v$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/duckyshelby/Mini crm' && git init && git remote add origin https://github\\.com/Minzduck/Mini_CRM\\.git && git remote -v && git ls-remote origin HEAD$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/duckyshelby/Mini crm' && git ls-remote --symref origin HEAD$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/duckyshelby/Mini crm' && git fetch origin main && git branch -r && git log origin/main --oneline -n 5$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/duckyshelby/Mini crm' && git checkout -b main && git add \\. && git commit -m 'Initial commit: add Mini CRM workspace' && git push -u origin main$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}
